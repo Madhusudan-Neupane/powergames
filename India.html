@@ -1,0 +1,1647 @@
+
+    ```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>POWER GAMES | Ultimate Gaming World</title>
+
+<!-- Gaming Font -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================================
+   POWER GAMES - COMPLETE ONE FILE WEBSITE
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: #03030c;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   ANIMATED BACKGROUND
+===================================================== */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(0,255,255,.15), transparent 25%),
+        radial-gradient(circle at 85% 20%, rgba(255,0,170,.15), transparent 25%),
+        radial-gradient(circle at 50% 80%, rgba(80,0,255,.15), transparent 30%);
+
+    animation: backgroundMove 10s infinite alternate;
+}
+
+@keyframes backgroundMove {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.15);
+    }
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+
+    background-size: 50px 50px;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 7%;
+
+    background: rgba(3,3,12,.85);
+    backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(0,255,255,.3);
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 30px #00ffff;
+}
+
+.logo span {
+    color: #00ffff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #00ffff;
+
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 30px #00ffff;
+}
+
+
+/* =====================================================
+   HOME SECTION
+===================================================== */
+
+#home {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    padding: 120px 20px 80px;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   FLOATING GAMING GRAPHICS
+===================================================== */
+
+.floating {
+    position: absolute;
+
+    font-size: 70px;
+
+    opacity: .18;
+
+    filter:
+        drop-shadow(0 0 15px #00ffff);
+
+    animation: floating 5s ease-in-out infinite;
+}
+
+.controller {
+    left: 7%;
+    top: 25%;
+}
+
+.car {
+    right: 8%;
+    top: 20%;
+
+    animation-delay: 1s;
+}
+
+.rocket {
+    left: 10%;
+    bottom: 15%;
+
+    animation-delay: 2s;
+}
+
+.trophy {
+    right: 10%;
+    bottom: 15%;
+
+    animation-delay: 3s;
+}
+
+.gamepad {
+    left: 45%;
+    top: 13%;
+
+    animation-delay: 1.5s;
+}
+
+@keyframes floating {
+
+    0%,100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-30px) rotate(10deg);
+    }
+
+}
+
+
+/* =====================================================
+   MARQUEE
+===================================================== */
+
+.marquee-box {
+    position: absolute;
+
+    top: 90px;
+
+    width: 100%;
+
+    color: #00ffff;
+
+    font-size: 28px;
+    font-weight: 900;
+
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 30px #00ffff,
+        0 0 60px #00ffff;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero-content {
+    max-width: 950px;
+
+    position: relative;
+    z-index: 5;
+}
+
+.badge {
+
+    display: inline-block;
+
+    padding: 10px 22px;
+
+    border: 1px solid #00ffff;
+    border-radius: 50px;
+
+    color: #00ffff;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 0 10px rgba(0,255,255,.4);
+
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+
+    0%,100% {
+        box-shadow: 0 0 10px rgba(0,255,255,.4);
+    }
+
+    50% {
+        box-shadow:
+            0 0 30px rgba(0,255,255,.8),
+            0 0 60px rgba(0,255,255,.3);
+    }
+}
+
+
+.hero h1 {
+
+    font-size: clamp(40px,8vw,90px);
+
+    font-weight: 900;
+
+    letter-spacing: 4px;
+
+    line-height: 1.05;
+
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+
+    display: block;
+
+    color: #ff00aa;
+
+    text-shadow:
+        0 0 10px #ff00aa,
+        0 0 30px #ff00aa,
+        0 0 70px #ff00aa;
+}
+
+.hero-text {
+
+    max-width: 750px;
+
+    margin: auto;
+
+    color: #bfc8da;
+
+    line-height: 1.9;
+
+    font-size: 14px;
+}
+
+.features {
+
+    margin-top: 25px;
+
+    color: #00ffff;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =====================================================
+   ENTER BUTTON
+===================================================== */
+
+.enter-btn {
+
+    display: inline-block;
+
+    margin-top: 40px;
+
+    padding: 18px 40px;
+
+    background: #00ffff;
+
+    color: #02020a;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 15px #00ffff,
+        0 0 40px rgba(0,255,255,.5);
+
+    transition: .3s;
+}
+
+.enter-btn:hover {
+
+    transform: scale(1.08);
+
+    background: white;
+
+    box-shadow:
+        0 0 25px white,
+        0 0 70px #00ffff;
+}
+
+
+/* =====================================================
+   CATEGORIES
+===================================================== */
+
+#categories {
+
+    padding: 90px 7%;
+
+    text-align: center;
+}
+
+.section-title {
+
+    font-size: 32px;
+
+    color: #00ffff;
+
+    text-shadow:
+        0 0 15px #00ffff,
+        0 0 30px #00ffff;
+
+    margin-bottom: 50px;
+}
+
+.category-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(200px,1fr));
+
+    gap: 25px;
+}
+
+.category {
+
+    padding: 35px 20px;
+
+    background: rgba(255,255,255,.035);
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    border-radius: 18px;
+
+    transition: .4s;
+}
+
+.category:hover {
+
+    transform:
+        translateY(-12px)
+        scale(1.03);
+
+    border-color: #00ffff;
+
+    box-shadow:
+        0 0 30px rgba(0,255,255,.35);
+}
+
+.category-icon {
+
+    font-size: 60px;
+
+    margin-bottom: 20px;
+}
+
+.category h3 {
+
+    color: #00ffff;
+
+    margin-bottom: 15px;
+}
+
+.category p {
+
+    color: #9da8bd;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   GAMING PORTAL
+===================================================== */
+
+#games {
+
+    padding: 100px 6%;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(0,255,255,.025),
+            transparent
+        );
+}
+
+.games-heading {
+
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+.games-heading h2 {
+
+    font-size: clamp(35px,6vw,65px);
+
+    margin-bottom: 20px;
+}
+
+.games-heading h2 span {
+
+    color: #00ffff;
+
+    text-shadow:
+        0 0 15px #00ffff,
+        0 0 40px #00ffff;
+}
+
+.games-heading p {
+
+    color: #9da8bd;
+
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   GAME CARDS
+===================================================== */
+
+.game-grid {
+
+    max-width: 1250px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+
+    gap: 30px;
+}
+
+.game-card {
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    background: rgba(255,255,255,.04);
+
+    border: 1px solid rgba(255,255,255,.12);
+
+    transition: .4s;
+}
+
+.game-card:hover {
+
+    transform: translateY(-12px);
+
+    border-color: #00ffff;
+
+    box-shadow:
+        0 0 30px rgba(0,255,255,.35),
+        0 20px 50px rgba(0,0,0,.5);
+}
+
+
+/* =====================================================
+   CARD GRAPHICS
+===================================================== */
+
+.game-graphic {
+
+    height: 210px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 100px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.game-graphic::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.08);
+
+    filter: blur(10px);
+}
+
+.racing {
+    background:
+        radial-gradient(circle,#ff3300,#200008);
+}
+
+.action {
+    background:
+        radial-gradient(circle,#9900ff,#08000f);
+}
+
+.indie {
+    background:
+        radial-gradient(circle,#ff0099,#17000d);
+}
+
+.arcade {
+    background:
+        radial-gradient(circle,#00ffff,#001518);
+}
+
+.space {
+    background:
+        radial-gradient(circle,#004cff,#02000f);
+}
+
+.strategy {
+    background:
+        radial-gradient(circle,#00aa66,#00150d);
+}
+
+.sports {
+    background:
+        radial-gradient(circle,#ff6600,#1c0700);
+}
+
+.adventure {
+    background:
+        radial-gradient(circle,#6600ff,#090014);
+}
+
+
+/* =====================================================
+   CARD INFORMATION
+===================================================== */
+
+.game-info {
+
+    padding: 25px;
+}
+
+.game-type {
+
+    display: inline-block;
+
+    padding: 6px 10px;
+
+    border: 1px solid #00ffff;
+
+    border-radius: 20px;
+
+    color: #00ffff;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.game-info h3 {
+
+    font-size: 22px;
+
+    margin-bottom: 12px;
+}
+
+.game-info p {
+
+    color: #9da8bd;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    min-height: 65px;
+}
+
+
+/* =====================================================
+   PLAY BUTTON
+===================================================== */
+
+.play-btn {
+
+    display: block;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    padding: 13px;
+
+    border-radius: 8px;
+
+    background: #00ffff;
+
+    color: #02020a;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    transition: .3s;
+}
+
+.play-btn:hover {
+
+    background: white;
+
+    transform: scale(1.04);
+
+    box-shadow:
+        0 0 25px #00ffff;
+}
+
+
+/* =====================================================
+   ABOUT
+===================================================== */
+
+#about {
+
+    padding: 100px 7%;
+
+    text-align: center;
+}
+
+.about-box {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,0,170,.4);
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,0,170,.08),
+            rgba(0,255,255,.05)
+        );
+
+    box-shadow:
+        0 0 40px rgba(255,0,170,.1);
+}
+
+.about-box h2 {
+
+    color: #ff00aa;
+
+    text-shadow:
+        0 0 20px #ff00aa;
+
+    margin-bottom: 25px;
+}
+
+.about-box p {
+
+    color: #aeb8cc;
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin: 15px 0;
+}
+
+.power-line {
+
+    margin-top: 30px;
+
+    color: #00ffff;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =====================================================
+   FINAL BANNER
+===================================================== */
+
+.final-banner {
+
+    text-align: center;
+
+    padding: 90px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,255,255,.06),
+            rgba(255,0,170,.06)
+        );
+}
+
+.final-banner h2 {
+
+    color: #ff00aa;
+
+    font-size: 35px;
+
+    text-shadow:
+        0 0 20px #ff00aa;
+
+    margin-bottom: 20px;
+}
+
+.final-banner p {
+
+    color: #aeb8cc;
+
+    font-size: 13px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    border-top: 1px solid rgba(255,255,255,.1);
+
+    color: #657086;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+}
+
+footer strong {
+
+    color: #00ffff;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:700px) {
+
+    nav {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+    .nav-links {
+
+        gap: 15px;
+
+    }
+
+    .floating {
+
+        font-size: 40px;
+
+    }
+
+    .marquee-box {
+
+        font-size: 18px;
+
+    }
+
+    .about-box {
+
+        padding: 30px 20px;
+
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav>
+
+    <div class="logo">
+        🎮 POWER <span>GAMES</span>
+    </div>
+
+    <div class="nav-links">
+
+        <a href="#home">HOME</a>
+
+        <a href="#categories">CATEGORIES</a>
+
+        <a href="#games">GAMES</a>
+
+        <a href="#about">ABOUT</a>
+
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+     HOME PAGE
+===================================================== -->
+
+<section id="home">
+
+
+    <!-- Decorative Gaming Graphics -->
+
+    <div class="floating controller">
+        🎮
+    </div>
+
+    <div class="floating car">
+        🏎️
+    </div>
+
+    <div class="floating rocket">
+        🚀
+    </div>
+
+    <div class="floating trophy">
+        🏆
+    </div>
+
+    <div class="floating gamepad">
+        👾
+    </div>
+
+
+    <!-- MARQUEE -->
+
+    <div class="marquee-box">
+
+        <marquee behavior="alternate" scrollamount="8">
+
+            ⚡ POWER GAMES ⚡
+            &nbsp;&nbsp;&nbsp;
+            🎮 POWER GAMES 🎮
+            &nbsp;&nbsp;&nbsp;
+            🔥 POWER GAMES 🔥
+            &nbsp;&nbsp;&nbsp;
+            🏆 POWER GAMES 🏆
+
+        </marquee>
+
+    </div>
+
+
+    <!-- HERO CONTENT -->
+
+    <div class="hero-content">
+
+        <div class="badge">
+
+            🔥 THE ULTIMATE GAMING DESTINATION 🔥
+
+        </div>
+
+
+        <h1>
+
+            WELCOME TO
+
+            <span>
+                POWER GAMES
+            </span>
+
+        </h1>
+
+
+        <p class="hero-text">
+
+            Enter the ultimate online gaming universe.
+            Discover racing, action, adventure, arcade,
+            puzzle, sports and countless other gaming
+            experiences from some of the world's most
+            popular gaming platforms.
+
+        </p>
+
+
+        <div class="features">
+
+            🚀 DISCOVER
+            &nbsp; • &nbsp;
+            🎮 PLAY
+            &nbsp; • &nbsp;
+            🏆 CHALLENGE
+            &nbsp; • &nbsp;
+            🔥 ENJOY
+
+        </div>
+
+
+        <a href="#games" class="enter-btn">
+
+            ENTER THE GAMING WORLD
+            &nbsp; ➜
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     GAME CATEGORIES
+===================================================== -->
+
+<section id="categories">
+
+    <h2 class="section-title">
+
+        ⚡ EXPLORE THE POWER ⚡
+
+    </h2>
+
+
+    <div class="category-grid">
+
+
+        <div class="category">
+
+            <div class="category-icon">
+                🏎️
+            </div>
+
+            <h3>
+                RACING
+            </h3>
+
+            <p>
+                Start your engine and become
+                the fastest racer.
+            </p>
+
+        </div>
+
+
+        <div class="category">
+
+            <div class="category-icon">
+                ⚔️
+            </div>
+
+            <h3>
+                ACTION
+            </h3>
+
+            <p>
+                Fight, survive and conquer
+                exciting worlds.
+            </p>
+
+        </div>
+
+
+        <div class="category">
+
+            <div class="category-icon">
+                🚀
+            </div>
+
+            <h3>
+                ADVENTURE
+            </h3>
+
+            <p>
+                Explore mysterious worlds
+                and epic adventures.
+            </p>
+
+        </div>
+
+
+        <div class="category">
+
+            <div class="category-icon">
+                🧩
+            </div>
+
+            <h3>
+                PUZZLE
+            </h3>
+
+            <p>
+                Challenge your brain and
+                solve difficult puzzles.
+            </p>
+
+        </div>
+
+
+        <div class="category">
+
+            <div class="category-icon">
+                👾
+            </div>
+
+            <h3>
+                ARCADE
+            </h3>
+
+            <p>
+                Enjoy classic arcade
+                gaming experiences.
+            </p>
+
+        </div>
+
+
+        <div class="category">
+
+            <div class="category-icon">
+                🏆
+            </div>
+
+            <h3>
+                SPORTS
+            </h3>
+
+            <p>
+                Compete, score and become
+                the ultimate champion.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     GAMING PORTAL
+===================================================== -->
+
+<section id="games">
+
+
+    <div class="games-heading">
+
+        <div class="badge">
+            🎮 GAME PORTAL
+        </div>
+
+        <h2>
+
+            CHOOSE YOUR
+
+            <span>
+                GAMING WORLD
+            </span>
+
+        </h2>
+
+        <p>
+            Click any platform below and start your gaming adventure.
+        </p>
+
+    </div>
+
+
+    <div class="game-grid">
+
+
+        <!-- POKI -->
+
+        <div class="game-card">
+
+            <div class="game-graphic racing">
+
+                🏎️
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    RACING & MORE
+                </div>
+
+                <h3>
+                    Poki Games
+                </h3>
+
+                <p>
+                    Explore thousands of online games
+                    including racing, action, adventure
+                    and multiplayer games.
+                </p>
+
+                <a
+                    href="https://poki.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 🚀
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CRAZY GAMES -->
+
+        <div class="game-card">
+
+            <div class="game-graphic action">
+
+                ⚔️
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    ACTION
+                </div>
+
+                <h3>
+                    CrazyGames
+                </h3>
+
+                <p>
+                    Play browser games including action,
+                    shooting, racing and multiplayer games.
+                </p>
+
+                <a
+                    href="https://www.crazygames.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 🔥
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ITCH.IO -->
+
+        <div class="game-card">
+
+            <div class="game-graphic indie">
+
+                🎨
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    INDIE GAMES
+                </div>
+
+                <h3>
+                    itch.io
+                </h3>
+
+                <p>
+                    Discover creative indie games
+                    created by independent developers.
+                </p>
+
+                <a
+                    href="https://itch.io/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    EXPLORE 🎮
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Y8 -->
+
+        <div class="game-card">
+
+            <div class="game-graphic arcade">
+
+                👾
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    ARCADE
+                </div>
+
+                <h3>
+                    Y8 Games
+                </h3>
+
+                <p>
+                    Discover a huge collection of
+                    browser games in many categories.
+                </p>
+
+                <a
+                    href="https://www.y8.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 👾
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAMEPIX -->
+
+        <div class="game-card">
+
+            <div class="game-graphic space">
+
+                🚀
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    SPACE & ADVENTURE
+                </div>
+
+                <h3>
+                    GamePix
+                </h3>
+
+                <p>
+                    Find browser games covering
+                    action, puzzle, racing and adventure.
+                </p>
+
+                <a
+                    href="https://www.gamepix.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 🚀
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ARMOR GAMES -->
+
+        <div class="game-card">
+
+            <div class="game-graphic strategy">
+
+                🛡️
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    STRATEGY
+                </div>
+
+                <h3>
+                    Armor Games
+                </h3>
+
+                <p>
+                    Explore action, strategy,
+                    adventure and puzzle games.
+                </p>
+
+                <a
+                    href="https://armorgames.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 🛡️
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- KONGREGATE -->
+
+        <div class="game-card">
+
+            <div class="game-graphic sports">
+
+                🎯
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    ONLINE GAMES
+                </div>
+
+                <h3>
+                    Kongregate
+                </h3>
+
+                <p>
+                    Discover different online gaming
+                    experiences and genres.
+                </p>
+
+                <a
+                    href="https://www.kongregate.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 🎯
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- NEWGROUNDS -->
+
+        <div class="game-card">
+
+            <div class="game-graphic adventure">
+
+                🌌
+
+            </div>
+
+            <div class="game-info">
+
+                <div class="game-type">
+                    CREATIVE
+                </div>
+
+                <h3>
+                    Newgrounds
+                </h3>
+
+                <p>
+                    Explore games and creative
+                    entertainment from independent creators.
+                </p>
+
+                <a
+                    href="https://www.newgrounds.com/games"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="play-btn">
+
+                    PLAY NOW 🎨
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     ABOUT POWER GAMES
+===================================================== -->
+
+<section id="about">
+
+    <div class="about-box">
+
+        <h2>
+            🎮 ABOUT POWER GAMES
+        </h2>
+
+        <p>
+
+            Power Games is an online gaming portal designed
+            for gamers who want quick access to exciting
+            gaming experiences.
+
+        </p>
+
+        <p>
+
+            From high-speed racing and intense action
+            to relaxing puzzles, arcade games and
+            exciting adventures, Power Games brings
+            the gaming world together in one place.
+
+        </p>
+
+        <div class="power-line">
+
+            ⚡ ONE PORTAL
+            &nbsp; • &nbsp;
+            MANY GAMES
+            &nbsp; • &nbsp;
+            ENDLESS FUN ⚡
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FINAL BANNER
+===================================================== -->
+
+<section class="final-banner">
+
+    <h2>
+        ⚡ READY TO PLAY? ⚡
+    </h2>
+
+    <p>
+        Choose your gaming platform and enter
+        the gaming universe!
+    </p>
+
+    <a href="#games" class="enter-btn">
+
+        🎮 PLAY GAMES
+
+    </a>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    © 2026
+    <strong>POWER GAMES</strong>
+
+    &nbsp; | &nbsp;
+
+    PLAY • EXPLORE • ENJOY
+
+</footer>
+
+
+</body>
+</html>
+```
+
+
+    <h2>
+        🎮 ABOUT POWER GAMES
+    </h2>
+
+    <p>
+        Power Games is a modern online gaming portal created
+        for gamers who love exciting, entertaining and
+        adventurous gaming experiences.
+    </p>
+
+    <p>
+        Our goal is to bring popular gaming platforms,
+        exciting games and endless entertainment together
+        in one powerful gaming destination.
+    </p>
+
+    <p>
+        🚀 Power Games is proudly designed and created by
+        <strong style="color:#00ffff;">Bidhan Neupane</strong>.
+    </p>
+
+    <div class="power-line">
+
+        ⚡ CREATED WITH PASSION
+        &nbsp; • &nbsp;
+        🎮 MADE FOR GAMERS
+        &nbsp; • &nbsp;
+        🏆 POWERED BY BIDHAN NEUPANE ⚡
+
+    </div>
+
+</div>
